@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Avi-Abby Beauty Salon</title>
+
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;color:#302638;background:#fff;line-height:1.6}
+header{background:white;text-align:center;padding:20px;border-bottom:2px solid #c49a35}
+.logo{width:150px;max-height:150px;object-fit:contain}
+nav{display:flex;justify-content:center;flex-wrap:wrap;gap:18px;padding:15px}
+nav a{color:#7412a5;text-decoration:none;font-weight:bold}
+.hero{background:#faf5fc;text-align:center;padding:65px 20px}
+h1,h2{color:#7412a5}
+.gold{color:#b58a25}
+section{padding:45px 7%;scroll-margin-top:20px}
+.button{display:inline-block;background:#7412a5;color:white;padding:13px 22px;border:0;border-radius:6px;text-decoration:none;cursor:pointer;margin:8px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px}
+.card{padding:18px;border:1px solid #eee;border-radius:10px;margin:10px 0}
+.price{color:#7412a5;font-weight:bold}
+input,select,textarea{width:100%;padding:13px;margin:8px 0 18px;border:1px solid #ccc;border-radius:6px}
+label{font-weight:bold}
+form{max-width:600px}
+footer{background:#321b40;color:white;text-align:center;padding:30px}
+</style>
+</head>
+
+<body>
+
+<header>
+<img src="logo.png" class="logo" alt="Avi-Abby Beauty Salon Logo">
+<h2>AVI - ABBY</h2>
+<p class="gold">BEAUTY SALON</p>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About Us</a>
+<a href="#services">Services</a>
+<a href="#booking">Booking</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<h1>Welcome to Avi-Abby Beauty Salon</h1>
+<p>Healthy Hair, Beauty, Confidence and Great Style.</p>
+<p>Experience professional hair styling and treatments designed to keep your hair beautiful, healthy and strong.</p>
+<a href="#booking" class="button">Book an Appointment</a>
+<a href="#services" class="button">Explore Our Services</a>
+<h3 class="gold">⭐ 4.0 / 5 Google Rating</h3>
+</section>
+
+<section id="about">
+<h2>About Avi-Abby Salon</h2>
+
+<p>Avi-Abby Salon was born from my passion for healthy, beautiful hair and my love for caring for and treating hair. I have always believed that healthy hair is the foundation of every beautiful hairstyle, and I wanted to create a space where women could receive the care their hair truly deserves.</p>
+
+<p>My passion goes beyond styling hair—I enjoy nurturing, treating, and helping my clients maintain healthy, strong, and beautiful hair. At Avi-Abby Salon, my goal is to make every client feel confident, beautiful, and well cared for.</p>
+
+<p>I also love keeping my clients beautiful, stylish, and updated with the latest hair trends, while still putting the health of their natural hair first.</p>
+
+<p>Avi-Abby Salon is more than just a salon—it is a place where healthy hair, beauty, confidence, and great style come together.</p>
+
+<div class="card">
+<h3>10 Years of Experience</h3>
+<p>Professional hair care and styling experience.</p>
+</div>
+</section>
+
+<section id="services">
+<h2>Our Services & Prices</h2>
+<p>Explore our available salon services and prices.</p>
+
+<div class="cards" id="servicesList"></div>
+
+<h2>Owner's Price Editor</h2>
+<div class="card">
+<p>Update your service prices using this section.</p>
+
+<label>Access Code</label>
+<input type="password" id="accessCode" placeholder="Enter access code">
+
+<label>Select Service</label>
+<select id="serviceChoice"></select>
+
+<label>New Price</label>
+<input type="text" id="newPrice" placeholder="Enter new price">
+
+<button class="button" onclick="changePrice()">Update Price</button>
+<p id="priceMessage"></p>
+</div>
+</section>
+
+<section id="booking">
+<h2>Book an Appointment</h2>
+<p>Please complete the form to request an appointment.</p>
+
+<form onsubmit="sendBooking(event)">
+
+<label>Full Name</label>
+<input type="text" id="name" required placeholder="Your full name">
+
+<label>Phone Number</label>
+<input type="tel" id="phone" required placeholder="Your phone number">
+
+<label>Choose a Service</label>
+<select id="bookingService" required></select>
+
+<label>Preferred Appointment Date</label>
+<input type="date" id="date" required>
+
+<label>Preferred Time</label>
+<input type="time" id="time" required>
+
+<label>Additional Information</label>
+<textarea id="note" rows="4" placeholder="Any additional information"></textarea>
+
+<button class="button" type="submit">Submit Booking Request</button>
+</form>
+</section>
+
+<section id="contact">
+<h2>Contact Avi-Abby Salon</h2>
+
+<div class="card">
+<p><b>Business Address:</b> 1st Avenue, 11 Road Junction, beside Fidelity Bank.</p>
+<p><b>Phone:</b> 08022519624</p>
+<p><b>Alternative Phone:</b> 07066656859</p>
+<p><b>Email:</b> abitorere@gmail.com</p>
+<p><b>Opening Days:</b> Monday – Saturday</p>
+<p><b>Opening Hours:</b> 9:00 AM – 6:00 PM</p>
+</div>
+
+<h3>Follow Us</h3>
+<p>Instagram: @aviabbys</p>
+<p>Facebook: Aviabby Beauty World</p>
+<p>TikTok: Avi-Abby Salon</p>
+
+<a class="button" href="https://wa.me/2348022519624">Chat With Us on WhatsApp</a>
+</section>
+
+<footer>
+<h2 style="color:white">AVI - ABBY BEAUTY SALON</h2>
+<p>Healthy Hair. Beauty. Confidence.</p>
+<p>Monday – Saturday | 9AM – 6PM</p>
+<p>© 2026 Avi-Abby Beauty Salon. All Rights Reserved.</p>
+</footer>
+
+<script>
+
+const services = [
+["Braids","From ₦30,000"],
+["Installation","₦25,000"],
+["Washing","₦3,000"],
+["Scalp Treatment","₦15,000"],
+["Deep Conditioning","₦20,000"],
+["Protein Treatment","₦20,000"],
+["Deep Protein","₦30,000"],
+["Cornrows 10pcs","₦3,000"],
+["Feeding","From ₦15,000"],
+["Stitch Braids","From ₦20,000"],
+["Small Stitch Braids","₦30,000"],
+["Boho Braids","₦35,000 - ₦50,000"],
+["Bone Straight","₦40,000 - ₦70,000"],
+["Fulani Braids","₦35,000"],
+["Knotless Braids Medium","₦25,000"],
+["Knotless Braids Small","₦35,000 - ₦40,000"],
+["Jedawada Braids","₦35,000"],
+["Blow Drying","₦5,000"],
+["Mini Twist","₦25,000"],
+["Small Size Twist","From ₦35,000"],
+["Flat Twist","₦10,000"],
+["Gel Up on Natural Hair","₦20,000"],
+["Touch Up","₦5,000"],
+["Natural Hair Blow Dry","₦5,000"],
+["Sewing","₦25,000"]
+];
+
+let prices = JSON.parse(localStorage.getItem("aviPrices")) || services.map(s => s[1]);
+
+function displayServices(){
+
+const list = document.getElementById("servicesList");
+const choice = document.getElementById("serviceChoice");
+const booking = document.getElementById("bookingService");
+
+list.innerHTML = "";
+choice.innerHTML = "";
+booking.innerHTML = '<option value="">Choose a service</option>';
+
+services.forEach((service,index)=>{
+
+list.innerHTML += `
+<div class="card">
+<h3>${service[0]}</h3>
+<p class="price">${prices[index]}</p>
+</div>`;
+
+choice.innerHTML += `<option value="${index}">${service[0]}</option>`;
+
+booking.innerHTML += `<option value="${service[0]}">${service[0]}</option>`;
+
+});
+}
+
+function changePrice(){
+
+if(document.getElementById("accessCode").value !== "AVI2026"){
+alert("Incorrect access code");
+return;
+}
+
+const index = document.getElementById("serviceChoice").value;
+const price = document.getElementById("newPrice").value.trim();
+
+if(!price){
+alert("Please enter a price");
+return;
+}
+
+prices[index] = price;
+
+localStorage.setItem("aviPrices",JSON.stringify(prices));
+
+displayServices();
+
+document.getElementById("priceMessage").innerText = "Price updated successfully.";
+
+document.getElementById("newPrice").value = "";
+}
+
+function sendBooking(event){
+
+event.preventDefault();
+
+const message = `
+Hello Avi-Abby Salon!
+
+I would like to request an appointment.
+
+Full Name: ${document.getElementById("name").value}
+
+Phone Number: ${document.getElementById("phone").value}
+
+Service: ${document.getElementById("bookingService").value}
+
+Appointment Date: ${document.getElementById("date").value}
+
+Preferred Time: ${document.getElementById("time").value}
+
+Additional Information: ${document.getElementById("note").value}
+`;
+
+const whatsappURL = "https://wa.me/2348022519624?text=" + encodeURIComponent(message);
+
+window.open(whatsappURL,"_blank");
+}
+
+displayServices();
+
+</script>
+
+</body>
+</html>
